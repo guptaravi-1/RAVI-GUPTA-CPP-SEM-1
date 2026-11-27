@@ -1,8 +1,6 @@
-# C++ Programming Lab - Units I to III
+This repository contains the C++ programs that are in 1st year,semester - 1
 
-This repository contains the C++ programs from the C++ Programming Laboratory Manual up to Unit III.
-
-## Units
+# Units
 
 ### Unit I - Introduction to Object-Oriented Programming
 1. Student Class with Details and Result Calculation
@@ -19,10 +17,7 @@ This repository contains the C++ programs from the C++ Programming Laboratory Ma
 2. Multiple and Hierarchical Inheritance
 3. Hybrid Inheritance and Ambiguity Resolution
 
-## Folder Structure
-
-- `Unit_1/`
-- `Unit_2/`
-- `Unit_3/`
-
-Each `.cpp` file is a separate lab program.
+### Unit IV - Polymorphism and Pointers
+1. Function and Operator Overloading
+2. Virtual Functions and Runtime Polymorphism
+3. Pointers, this Pointer, and Abstract Classes
