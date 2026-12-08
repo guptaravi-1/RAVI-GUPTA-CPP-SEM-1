@@ -20,4 +20,9 @@ This repository contains the C++ programs that are in 1st year,semester - 1
 ### Unit IV - Polymorphism and Pointers
 1. Function and Operator Overloading
 2. Virtual Functions and Runtime Polymorphism
-3. Pointers, this Pointer, and Abstract Classes
+3. Pointers, this Pointer, and Abstract 0Classes
+
+### Unit V: Templates and Exception Handling
+1.  Function Templates
+2.  Class Template Calculator
+3.  Exception Handling 
